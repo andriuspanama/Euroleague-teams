@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-06 05:23",
+ "updated": "2026-12-06 15:03",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -97,9 +97,18 @@
    "logo": "logos/9c75fb783005.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 3,
-   "record": "7-1",
+   "rank": 2,
+   "record": "8-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "72:89",
+     "opponent": "Mykonos",
+     "venue": "A",
+     "date": "06.12. 12:00",
+     "pf": 89,
+     "pa": 72
+    },
     {
      "wl": "W",
      "score": "85:72",
@@ -126,20 +135,20 @@
      "date": "08.11. 11:00",
      "pf": 83,
      "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "101:91",
-     "opponent": "Aris",
-     "venue": "A",
-     "date": "01.11. 15:00",
-     "pf": 91,
-     "pa": 101
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "72:89",
+     "opponent": "Mykonos",
+     "venue": "A",
+     "date": "06.12. 12:00",
+     "pf": 89,
+     "pa": 72
+    },
+    {
+     "wl": "W",
      "score": "85:72",
      "opponent": "Maroussi",
      "venue": "H",
@@ -164,20 +173,11 @@
      "date": "08.11. 11:00",
      "pf": 83,
      "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "101:91",
-     "opponent": "Aris",
-     "venue": "A",
-     "date": "01.11. 15:00",
-     "pf": 91,
-     "pa": 101
     }
    ],
    "next": {
-    "date": "06.12. 12:00",
-    "opponent": "Mykonos"
+    "date": "13.12. 14:00",
+    "opponent": "Iraklis"
    },
    "note": ""
   },
@@ -275,9 +275,18 @@
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 6,
-   "record": "6-3",
+   "rank": 3,
+   "record": "7-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "105:74",
+     "opponent": "Trabzonspor",
+     "venue": "H",
+     "date": "06.12. 10:00",
+     "pf": 105,
+     "pa": 74
+    },
     {
      "wl": "L",
      "score": "92:88",
@@ -304,19 +313,19 @@
      "date": "07.11. 17:30",
      "pf": 78,
      "pa": 59
-    },
-    {
-     "wl": "W",
-     "score": "88:77",
-     "opponent": "Tofas",
-     "venue": "H",
-     "date": "01.11. 12:30",
-     "pf": 88,
-     "pa": 77
     }
    ],
    "games": [
     {
+     "wl": "W",
+     "score": "105:74",
+     "opponent": "Trabzonspor",
+     "venue": "H",
+     "date": "06.12. 10:00",
+     "pf": 105,
+     "pa": 74
+    },
+    {
      "wl": "L",
      "score": "92:88",
      "opponent": "Besiktas",
@@ -342,20 +351,11 @@
      "date": "07.11. 17:30",
      "pf": 78,
      "pa": 59
-    },
-    {
-     "wl": "W",
-     "score": "88:77",
-     "opponent": "Tofas",
-     "venue": "H",
-     "date": "01.11. 12:30",
-     "pf": 88,
-     "pa": 77
     }
    ],
    "next": {
-    "date": "06.12. 10:00",
-    "opponent": "Trabzonspor"
+    "date": "12.12. 10:00",
+    "opponent": "Bordo Bandirma"
    },
    "note": ""
   },
@@ -454,8 +454,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 1,
-   "record": "9-0",
+   "record": "10-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "116:78",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "06.12. 11:30",
+     "pf": 116,
+     "pa": 78
+    },
     {
      "wl": "W",
      "score": "91:88",
@@ -482,20 +491,20 @@
      "date": "08.11. 18:00",
      "pf": 90,
      "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "90:79",
-     "opponent": "San Pablo Burgos",
-     "venue": "H",
-     "date": "01.11. 11:30",
-     "pf": 90,
-     "pa": 79
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "116:78",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "06.12. 11:30",
+     "pf": 116,
+     "pa": 78
+    },
+    {
+     "wl": "W",
      "score": "91:88",
      "opponent": "Joventut Badalona",
      "venue": "H",
@@ -520,20 +529,11 @@
      "date": "08.11. 18:00",
      "pf": 90,
      "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "90:79",
-     "opponent": "San Pablo Burgos",
-     "venue": "H",
-     "date": "01.11. 11:30",
-     "pf": 90,
-     "pa": 79
     }
    ],
    "next": {
-    "date": "06.12. 11:30",
-    "opponent": "MoraBanc Andorra"
+    "date": "08.12. 16:00",
+    "opponent": "Leyma Coruna"
    },
    "note": ""
   },
@@ -810,8 +810,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 4,
-   "record": "6-3",
+   "record": "6-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "91:84",
+     "opponent": "Basquet Girona",
+     "venue": "A",
+     "date": "06.12. 11:00",
+     "pf": 84,
+     "pa": 91
+    },
     {
      "wl": "L",
      "score": "94:82",
@@ -838,20 +847,20 @@
      "date": "08.11. 11:00",
      "pf": 99,
      "pa": 91
-    },
-    {
-     "wl": "W",
-     "score": "89:92",
-     "opponent": "Unicaja",
-     "venue": "A",
-     "date": "01.11. 18:00",
-     "pf": 92,
-     "pa": 89
     }
    ],
    "games": [
     {
      "wl": "L",
+     "score": "91:84",
+     "opponent": "Basquet Girona",
+     "venue": "A",
+     "date": "06.12. 11:00",
+     "pf": 84,
+     "pa": 91
+    },
+    {
+     "wl": "L",
      "score": "94:82",
      "opponent": "Tenerife",
      "venue": "A",
@@ -876,20 +885,11 @@
      "date": "08.11. 11:00",
      "pf": 99,
      "pa": 91
-    },
-    {
-     "wl": "W",
-     "score": "89:92",
-     "opponent": "Unicaja",
-     "venue": "A",
-     "date": "01.11. 18:00",
-     "pf": 92,
-     "pa": 89
     }
    ],
    "next": {
-    "date": "06.12. 11:00",
-    "opponent": "Basquet Girona"
+    "date": "08.12. 11:00",
+    "opponent": "Forca Lleida"
    },
    "note": ""
   },
@@ -977,8 +977,8 @@
     }
    ],
    "next": {
-    "date": "06.12. 14:50",
-    "opponent": "Rytas"
+    "date": "12.12. 15:00",
+    "opponent": "Taurage"
    },
    "note": ""
   },
@@ -1058,9 +1058,18 @@
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 5,
-   "record": "6-3",
+   "rank": 2,
+   "record": "7-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "86:79",
+     "opponent": "Turk Telekom",
+     "venue": "H",
+     "date": "06.12. 12:30",
+     "pf": 86,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "70:77",
@@ -1087,20 +1096,20 @@
      "date": "08.11. 12:30",
      "pf": 87,
      "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "77:87",
-     "opponent": "Petkim Spor",
-     "venue": "A",
-     "date": "02.11. 15:00",
-     "pf": 87,
-     "pa": 77
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "86:79",
+     "opponent": "Turk Telekom",
+     "venue": "H",
+     "date": "06.12. 12:30",
+     "pf": 86,
+     "pa": 79
+    },
+    {
+     "wl": "W",
      "score": "70:77",
      "opponent": "Trabzonspor",
      "venue": "A",
@@ -1125,20 +1134,11 @@
      "date": "08.11. 12:30",
      "pf": 87,
      "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "77:87",
-     "opponent": "Petkim Spor",
-     "venue": "A",
-     "date": "02.11. 15:00",
-     "pf": 87,
-     "pa": 77
     }
    ],
    "next": {
-    "date": "06.12. 12:30",
-    "opponent": "Turk Telekom"
+    "date": "12.12. 17:30",
+    "opponent": "Galatasaray"
    },
    "note": ""
   },
@@ -1146,7 +1146,7 @@
    "name": "Virtus Bologna",
    "logo": "logos/a521f88d4d91.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 1,
    "record": "8-1",
    "last5": [
@@ -1236,7 +1236,7 @@
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 8,
+   "rank": 11,
    "record": "5-4",
    "last5": [
     {
@@ -1324,7 +1324,7 @@
    "name": "Olimpia Milano",
    "logo": "logos/8ba53e5cb6fd.png",
    "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
+   "league_logo": "logos/b55c66fda764.png",
    "rank": 3,
    "record": "6-3",
    "last5": [
