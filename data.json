@@ -1,7 +1,7 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-07 05:46",
- "comp_logo": "logos/a4426d3c0e5a.png",
+ "updated": "2026-12-07 18:10",
+ "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
    "name": "Olympiacos",
@@ -897,7 +897,7 @@
    "name": "Zalgiris Kaunas",
    "logo": "logos/207f4b8cf1bd.png",
    "league": "LKL",
-   "league_logo": "logos/c5eddc9adb50.png",
+   "league_logo": "logos/e5d4a9d7c1bb.png",
    "rank": 1,
    "record": "12-0",
    "last5": [
@@ -1048,8 +1048,8 @@
     }
    ],
    "next": {
-    "date": "07.12. 16:30",
-    "opponent": "Ironi Eilat"
+    "date": "12.12. 17:15",
+    "opponent": "Hapoel HaEmek"
    },
    "note": ""
   },
@@ -1315,8 +1315,8 @@
     }
    ],
    "next": {
-    "date": "07.12. 16:00",
-    "opponent": "Bordo Bandirma"
+    "date": "13.12. 15:00",
+    "opponent": "Denizli Basket"
    },
    "note": ""
   },
