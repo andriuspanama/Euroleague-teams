@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-08 06:58",
+ "updated": "2026-12-08 21:05",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -187,8 +187,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 2,
-   "record": "8-2",
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "92:84",
+     "opponent": "Joventut Badalona",
+     "venue": "A",
+     "date": "08.12. 18:00",
+     "pf": 84,
+     "pa": 92
+    },
     {
      "wl": "W",
      "score": "87:101",
@@ -228,6 +237,15 @@
    ],
    "games": [
     {
+     "wl": "L",
+     "score": "92:84",
+     "opponent": "Joventut Badalona",
+     "venue": "A",
+     "date": "08.12. 18:00",
+     "pf": 84,
+     "pa": 92
+    },
+    {
      "wl": "W",
      "score": "87:101",
      "opponent": "Unicaja",
@@ -265,8 +283,8 @@
     }
    ],
    "next": {
-    "date": "08.12. 18:00",
-    "opponent": "Joventut Badalona"
+    "date": "13.12. 17:00",
+    "opponent": "Manresa"
    },
    "note": ""
   },
@@ -454,8 +472,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 1,
-   "record": "10-0",
+   "record": "11-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
+    },
     {
      "wl": "W",
      "score": "116:78",
@@ -496,6 +523,15 @@
    "games": [
     {
      "wl": "W",
+     "score": "83:104",
+     "opponent": "Leyma Coruna",
+     "venue": "A",
+     "date": "08.12. 16:00",
+     "pf": 104,
+     "pa": 83
+    },
+    {
+     "wl": "W",
      "score": "116:78",
      "opponent": "MoraBanc Andorra",
      "venue": "H",
@@ -532,8 +568,8 @@
     }
    ],
    "next": {
-    "date": "08.12. 16:00",
-    "opponent": "Leyma Coruna"
+    "date": "12.12. 20:00",
+    "opponent": "Breogan"
    },
    "note": ""
   },
@@ -810,8 +846,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 5,
-   "record": "6-4",
+   "record": "7-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "105:75",
+     "opponent": "Forca Lleida",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 105,
+     "pa": 75
+    },
     {
      "wl": "L",
      "score": "91:84",
@@ -851,6 +896,15 @@
    ],
    "games": [
     {
+     "wl": "W",
+     "score": "105:75",
+     "opponent": "Forca Lleida",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 105,
+     "pa": 75
+    },
+    {
      "wl": "L",
      "score": "91:84",
      "opponent": "Basquet Girona",
@@ -888,8 +942,8 @@
     }
    ],
    "next": {
-    "date": "08.12. 11:00",
-    "opponent": "Forca Lleida"
+    "date": "13.12. 18:00",
+    "opponent": "San Pablo Burgos"
    },
    "note": ""
   },
@@ -1164,7 +1218,7 @@
    "name": "Virtus Bologna",
    "logo": "logos/a521f88d4d91.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 1,
    "record": "9-1",
    "last5": [
@@ -1342,7 +1396,7 @@
    "name": "Olimpia Milano",
    "logo": "logos/8ba53e5cb6fd.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 3,
    "record": "7-3",
    "last5": [
@@ -1431,7 +1485,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -1664,8 +1718,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 4,
-   "record": "6-4",
+   "record": "7-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "86:77",
+     "opponent": "Obradoiro CAB",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 86,
+     "pa": 77
+    },
     {
      "wl": "W",
      "score": "99:97",
@@ -1706,6 +1769,15 @@
    "games": [
     {
      "wl": "W",
+     "score": "86:77",
+     "opponent": "Obradoiro CAB",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 86,
+     "pa": 77
+    },
+    {
+     "wl": "W",
      "score": "99:97",
      "opponent": "Murcia",
      "venue": "H",
@@ -1742,8 +1814,8 @@
     }
    ],
    "next": {
-    "date": "08.12. 11:00",
-    "opponent": "Obradoiro CAB"
+    "date": "13.12. 11:30",
+    "opponent": "Leyma Coruna"
    },
    "note": ""
   }
