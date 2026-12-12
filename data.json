@@ -1,14 +1,14 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-12 02:04",
- "comp_logo": "logos/a4426d3c0e5a.png",
+ "updated": "2026-12-12 17:38",
+ "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
    "name": "Olympiacos",
    "logo": "logos/a8e763b6b424.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 4,
+   "rank": 5,
    "record": "8-1",
    "last5": [
     {
@@ -97,7 +97,7 @@
    "logo": "logos/9c75fb783005.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 2,
+   "rank": 3,
    "record": "8-1",
    "last5": [
     {
@@ -186,9 +186,18 @@
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 3,
-   "record": "7-3",
+   "rank": 2,
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "91:101",
+     "opponent": "Bordo Bandirma",
+     "venue": "A",
+     "date": "12.12. 10:00",
+     "pf": 101,
+     "pa": 91
+    },
     {
      "wl": "W",
      "score": "105:74",
@@ -215,20 +224,20 @@
      "date": "15.11. 17:30",
      "pf": 77,
      "pa": 75
-    },
-    {
-     "wl": "W",
-     "score": "59:78",
-     "opponent": "Bursaspor",
-     "venue": "A",
-     "date": "07.11. 17:30",
-     "pf": 78,
-     "pa": 59
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "91:101",
+     "opponent": "Bordo Bandirma",
+     "venue": "A",
+     "date": "12.12. 10:00",
+     "pf": 101,
+     "pa": 91
+    },
+    {
+     "wl": "W",
      "score": "105:74",
      "opponent": "Trabzonspor",
      "venue": "H",
@@ -253,20 +262,11 @@
      "date": "15.11. 17:30",
      "pf": 77,
      "pa": 75
-    },
-    {
-     "wl": "W",
-     "score": "59:78",
-     "opponent": "Bursaspor",
-     "venue": "A",
-     "date": "07.11. 17:30",
-     "pf": 78,
-     "pa": 59
     }
    ],
    "next": {
-    "date": "12.12. 10:00",
-    "opponent": "Bordo Bandirma"
+    "date": "20.12. 12:30",
+    "opponent": "Turk Telekom"
    },
    "note": ""
   },
@@ -363,7 +363,7 @@
    "name": "Dubai",
    "logo": "logos/8f361860857d.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 2,
    "record": "8-1",
    "last5": [
@@ -452,7 +452,7 @@
    "name": "Partizan Mozzart Bet",
    "logo": "logos/b85eb70fe82f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
    "record": "8-1",
    "last5": [
@@ -532,8 +532,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 18:00",
-    "opponent": "Spartak Subotica"
+    "date": "20.12. 18:30",
+    "opponent": "Mega Basket"
    },
    "note": ""
   },
@@ -719,7 +719,7 @@
    "name": "Crvena Zvezda Meridianbet",
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
    "record": "7-2",
    "last5": [
@@ -799,8 +799,8 @@
     }
    ],
    "next": {
-    "date": "13.12. 12:00",
-    "opponent": "Borac Mozzart"
+    "date": "20.12. 12:00",
+    "opponent": "FMP Beograd"
    },
    "note": ""
   },
@@ -888,8 +888,8 @@
     }
    ],
    "next": {
-    "date": "12.12. 17:15",
-    "opponent": "Hapoel HaEmek"
+    "date": "19.12. 17:15",
+    "opponent": "Maccabi Rishon"
    },
    "note": ""
   },
@@ -988,8 +988,17 @@
    "league": "LKL",
    "league_logo": "logos/c5eddc9adb50.png",
    "rank": 1,
-   "record": "12-0",
+   "record": "13-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "64:108",
+     "opponent": "Taurage",
+     "venue": "A",
+     "date": "12.12. 15:00",
+     "pf": 108,
+     "pa": 64
+    },
     {
      "wl": "W",
      "score": "98:91",
@@ -1016,20 +1025,20 @@
      "date": "15.11. 14:50",
      "pf": 87,
      "pa": 82
-    },
-    {
-     "wl": "W",
-     "score": "85:94",
-     "opponent": "Juventus",
-     "venue": "A",
-     "date": "08.11. 14:50",
-     "pf": 94,
-     "pa": 85
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "64:108",
+     "opponent": "Taurage",
+     "venue": "A",
+     "date": "12.12. 15:00",
+     "pf": 108,
+     "pa": 64
+    },
+    {
+     "wl": "W",
      "score": "98:91",
      "opponent": "Rytas",
      "venue": "H",
@@ -1054,20 +1063,11 @@
      "date": "15.11. 14:50",
      "pf": 87,
      "pa": 82
-    },
-    {
-     "wl": "W",
-     "score": "85:94",
-     "opponent": "Juventus",
-     "venue": "A",
-     "date": "08.11. 14:50",
-     "pf": 94,
-     "pa": 85
     }
    ],
    "next": {
-    "date": "12.12. 15:00",
-    "opponent": "Taurage"
+    "date": "20.12. 14:50",
+    "opponent": "Nevezis"
    },
    "note": ""
   },
@@ -1165,7 +1165,7 @@
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 2,
+   "rank": 4,
    "record": "7-3",
    "last5": [
     {
@@ -1244,8 +1244,8 @@
     }
    ],
    "next": {
-    "date": "12.12. 17:30",
-    "opponent": "Galatasaray"
+    "date": "20.12. 15:00",
+    "opponent": "Bahcesehir Kol."
    },
    "note": ""
   },
@@ -1343,7 +1343,7 @@
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 7,
+   "rank": 8,
    "record": "6-4",
    "last5": [
     {
