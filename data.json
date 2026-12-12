@@ -1,7 +1,7 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-11 08:49",
- "comp_logo": "logos/5023133ad812.png",
+ "updated": "2026-12-12 02:04",
+ "comp_logo": "logos/a4426d3c0e5a.png",
  "teams": [
   {
    "name": "Olympiacos",
@@ -363,7 +363,7 @@
    "name": "Dubai",
    "logo": "logos/8f361860857d.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 2,
    "record": "8-1",
    "last5": [
@@ -445,6 +445,95 @@
    "next": {
     "date": "13.12. 09:00",
     "opponent": "Perspektiva Ilirija"
+   },
+   "note": ""
+  },
+  {
+   "name": "Partizan Mozzart Bet",
+   "logo": "logos/b85eb70fe82f.png",
+   "league": "Adrijos lyga",
+   "league_logo": "logos/4ecaeb496585.png",
+   "rank": 1,
+   "record": "8-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "71:102",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "05.12. 19:00",
+     "pf": 102,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "78:76",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "22.11. 18:30",
+     "pf": 78,
+     "pa": 76
+    },
+    {
+     "wl": "L",
+     "score": "81:74",
+     "opponent": "Zadar",
+     "venue": "A",
+     "date": "14.11. 17:30",
+     "pf": 74,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "92:80",
+     "opponent": "Studentski Centar",
+     "venue": "H",
+     "date": "08.11. 12:00",
+     "pf": 92,
+     "pa": 80
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "71:102",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "05.12. 19:00",
+     "pf": 102,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "78:76",
+     "opponent": "Dubai",
+     "venue": "H",
+     "date": "22.11. 18:30",
+     "pf": 78,
+     "pa": 76
+    },
+    {
+     "wl": "L",
+     "score": "81:74",
+     "opponent": "Zadar",
+     "venue": "A",
+     "date": "14.11. 17:30",
+     "pf": 74,
+     "pa": 81
+    },
+    {
+     "wl": "W",
+     "score": "92:80",
+     "opponent": "Studentski Centar",
+     "venue": "H",
+     "date": "08.11. 12:00",
+     "pf": 92,
+     "pa": 80
+    }
+   ],
+   "next": {
+    "date": "13.12. 18:00",
+    "opponent": "Spartak Subotica"
    },
    "note": ""
   },
@@ -534,95 +623,6 @@
    "next": {
     "date": "13.12. 18:00",
     "opponent": "Lyon-Villeurbanne"
-   },
-   "note": ""
-  },
-  {
-   "name": "Partizan Mozzart Bet",
-   "logo": "logos/b85eb70fe82f.png",
-   "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
-   "rank": 1,
-   "record": "8-1",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "71:102",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "A",
-     "date": "05.12. 19:00",
-     "pf": 102,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "78:76",
-     "opponent": "Dubai",
-     "venue": "H",
-     "date": "22.11. 18:30",
-     "pf": 78,
-     "pa": 76
-    },
-    {
-     "wl": "L",
-     "score": "81:74",
-     "opponent": "Zadar",
-     "venue": "A",
-     "date": "14.11. 17:30",
-     "pf": 74,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "92:80",
-     "opponent": "Studentski Centar",
-     "venue": "H",
-     "date": "08.11. 12:00",
-     "pf": 92,
-     "pa": 80
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "71:102",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "A",
-     "date": "05.12. 19:00",
-     "pf": 102,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "78:76",
-     "opponent": "Dubai",
-     "venue": "H",
-     "date": "22.11. 18:30",
-     "pf": 78,
-     "pa": 76
-    },
-    {
-     "wl": "L",
-     "score": "81:74",
-     "opponent": "Zadar",
-     "venue": "A",
-     "date": "14.11. 17:30",
-     "pf": 74,
-     "pa": 81
-    },
-    {
-     "wl": "W",
-     "score": "92:80",
-     "opponent": "Studentski Centar",
-     "venue": "H",
-     "date": "08.11. 12:00",
-     "pf": 92,
-     "pa": 80
-    }
-   ],
-   "next": {
-    "date": "13.12. 18:00",
-    "opponent": "Spartak Subotica"
    },
    "note": ""
   },
@@ -719,7 +719,7 @@
    "name": "Crvena Zvezda Meridianbet",
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 1,
    "record": "7-2",
    "last5": [
@@ -801,113 +801,6 @@
    "next": {
     "date": "13.12. 12:00",
     "opponent": "Borac Mozzart"
-   },
-   "note": ""
-  },
-  {
-   "name": "Barcelona",
-   "logo": "logos/1bb9853748d7.png",
-   "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 5,
-   "record": "7-4",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "105:75",
-     "opponent": "Forca Lleida",
-     "venue": "H",
-     "date": "08.12. 11:00",
-     "pf": 105,
-     "pa": 75
-    },
-    {
-     "wl": "L",
-     "score": "91:84",
-     "opponent": "Basquet Girona",
-     "venue": "A",
-     "date": "06.12. 11:00",
-     "pf": 84,
-     "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "94:82",
-     "opponent": "Tenerife",
-     "venue": "A",
-     "date": "22.11. 17:00",
-     "pf": 82,
-     "pa": 94
-    },
-    {
-     "wl": "W",
-     "score": "108:83",
-     "opponent": "Obradoiro CAB",
-     "venue": "H",
-     "date": "15.11. 16:00",
-     "pf": 108,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "99:91",
-     "opponent": "Breogan",
-     "venue": "H",
-     "date": "08.11. 11:00",
-     "pf": 99,
-     "pa": 91
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "105:75",
-     "opponent": "Forca Lleida",
-     "venue": "H",
-     "date": "08.12. 11:00",
-     "pf": 105,
-     "pa": 75
-    },
-    {
-     "wl": "L",
-     "score": "91:84",
-     "opponent": "Basquet Girona",
-     "venue": "A",
-     "date": "06.12. 11:00",
-     "pf": 84,
-     "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "94:82",
-     "opponent": "Tenerife",
-     "venue": "A",
-     "date": "22.11. 17:00",
-     "pf": 82,
-     "pa": 94
-    },
-    {
-     "wl": "W",
-     "score": "108:83",
-     "opponent": "Obradoiro CAB",
-     "venue": "H",
-     "date": "15.11. 16:00",
-     "pf": 108,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "99:91",
-     "opponent": "Breogan",
-     "venue": "H",
-     "date": "08.11. 11:00",
-     "pf": 99,
-     "pa": 91
-    }
-   ],
-   "next": {
-    "date": "13.12. 18:00",
-    "opponent": "San Pablo Burgos"
    },
    "note": ""
   },
@@ -997,6 +890,95 @@
    "next": {
     "date": "12.12. 17:15",
     "opponent": "Hapoel HaEmek"
+   },
+   "note": ""
+  },
+  {
+   "name": "Barcelona",
+   "logo": "logos/1bb9853748d7.png",
+   "league": "ACB",
+   "league_logo": "logos/c68ff65a02e9.png",
+   "rank": 5,
+   "record": "7-4",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "105:75",
+     "opponent": "Forca Lleida",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 105,
+     "pa": 75
+    },
+    {
+     "wl": "L",
+     "score": "91:84",
+     "opponent": "Basquet Girona",
+     "venue": "A",
+     "date": "06.12. 11:00",
+     "pf": 84,
+     "pa": 91
+    },
+    {
+     "wl": "L",
+     "score": "94:82",
+     "opponent": "Tenerife",
+     "venue": "A",
+     "date": "22.11. 17:00",
+     "pf": 82,
+     "pa": 94
+    },
+    {
+     "wl": "W",
+     "score": "108:83",
+     "opponent": "Obradoiro CAB",
+     "venue": "H",
+     "date": "15.11. 16:00",
+     "pf": 108,
+     "pa": 83
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "105:75",
+     "opponent": "Forca Lleida",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 105,
+     "pa": 75
+    },
+    {
+     "wl": "L",
+     "score": "91:84",
+     "opponent": "Basquet Girona",
+     "venue": "A",
+     "date": "06.12. 11:00",
+     "pf": 84,
+     "pa": 91
+    },
+    {
+     "wl": "L",
+     "score": "94:82",
+     "opponent": "Tenerife",
+     "venue": "A",
+     "date": "22.11. 17:00",
+     "pf": 82,
+     "pa": 94
+    },
+    {
+     "wl": "W",
+     "score": "108:83",
+     "opponent": "Obradoiro CAB",
+     "venue": "H",
+     "date": "15.11. 16:00",
+     "pf": 108,
+     "pa": 83
+    }
+   ],
+   "next": {
+    "date": "13.12. 18:00",
+    "opponent": "San Pablo Burgos"
    },
    "note": ""
   },
@@ -1179,95 +1161,6 @@
    "note": ""
   },
   {
-   "name": "Besiktas",
-   "logo": "logos/2c1420f05f20.png",
-   "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
-   "rank": 6,
-   "record": "6-4",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "80:87",
-     "opponent": "Bordo Bandirma",
-     "venue": "A",
-     "date": "07.12. 16:00",
-     "pf": 87,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "92:88",
-     "opponent": "Fenerbahce",
-     "venue": "H",
-     "date": "22.11. 17:30",
-     "pf": 92,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "76:71",
-     "opponent": "Bursaspor",
-     "venue": "H",
-     "date": "15.11. 15:00",
-     "pf": 76,
-     "pa": 71
-    },
-    {
-     "wl": "L",
-     "score": "84:83",
-     "opponent": "Karsiyaka",
-     "venue": "A",
-     "date": "09.11. 16:00",
-     "pf": 83,
-     "pa": 84
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "80:87",
-     "opponent": "Bordo Bandirma",
-     "venue": "A",
-     "date": "07.12. 16:00",
-     "pf": 87,
-     "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "92:88",
-     "opponent": "Fenerbahce",
-     "venue": "H",
-     "date": "22.11. 17:30",
-     "pf": 92,
-     "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "76:71",
-     "opponent": "Bursaspor",
-     "venue": "H",
-     "date": "15.11. 15:00",
-     "pf": 76,
-     "pa": 71
-    },
-    {
-     "wl": "L",
-     "score": "84:83",
-     "opponent": "Karsiyaka",
-     "venue": "A",
-     "date": "09.11. 16:00",
-     "pf": 83,
-     "pa": 84
-    }
-   ],
-   "next": {
-    "date": "13.12. 15:00",
-    "opponent": "Denizli Basket"
-   },
-   "note": ""
-  },
-  {
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
@@ -1446,73 +1339,91 @@
    "note": ""
   },
   {
-   "name": "Maccabi Tel Aviv",
-   "logo": "logos/06951b3cfab7.png",
-   "league": "Super League",
-   "league_logo": "logos/7af634241793.png",
-   "rank": 5,
-   "record": "4-3",
+   "name": "Besiktas",
+   "logo": "logos/2c1420f05f20.png",
+   "league": "Super Lig",
+   "league_logo": "logos/883974099325.png",
+   "rank": 7,
+   "record": "6-4",
    "last5": [
     {
      "wl": "W",
-     "score": "76:91",
-     "opponent": "Maccabi Ashdod",
+     "score": "80:87",
+     "opponent": "Bordo Bandirma",
      "venue": "A",
-     "date": "07.12. 18:55",
-     "pf": 91,
-     "pa": 76
+     "date": "07.12. 16:00",
+     "pf": 87,
+     "pa": 80
     },
     {
      "wl": "W",
-     "score": "93:58",
-     "opponent": "Hapoel Holon",
+     "score": "92:88",
+     "opponent": "Fenerbahce",
      "venue": "H",
-     "date": "21.11. 18:55",
-     "pf": 93,
-     "pa": 58
+     "date": "22.11. 17:30",
+     "pf": 92,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "76:71",
+     "opponent": "Bursaspor",
+     "venue": "H",
+     "date": "15.11. 15:00",
+     "pf": 76,
+     "pa": 71
     },
     {
      "wl": "L",
-     "score": "77:82",
-     "opponent": "Hapoel Jerusalem",
-     "venue": "H",
-     "date": "14.11. 18:55",
-     "pf": 77,
-     "pa": 82
+     "score": "84:83",
+     "opponent": "Karsiyaka",
+     "venue": "A",
+     "date": "09.11. 16:00",
+     "pf": 83,
+     "pa": 84
     }
    ],
    "games": [
     {
      "wl": "W",
-     "score": "76:91",
-     "opponent": "Maccabi Ashdod",
+     "score": "80:87",
+     "opponent": "Bordo Bandirma",
      "venue": "A",
-     "date": "07.12. 18:55",
-     "pf": 91,
-     "pa": 76
+     "date": "07.12. 16:00",
+     "pf": 87,
+     "pa": 80
     },
     {
      "wl": "W",
-     "score": "93:58",
-     "opponent": "Hapoel Holon",
+     "score": "92:88",
+     "opponent": "Fenerbahce",
      "venue": "H",
-     "date": "21.11. 18:55",
-     "pf": 93,
-     "pa": 58
+     "date": "22.11. 17:30",
+     "pf": 92,
+     "pa": 88
+    },
+    {
+     "wl": "W",
+     "score": "76:71",
+     "opponent": "Bursaspor",
+     "venue": "H",
+     "date": "15.11. 15:00",
+     "pf": 76,
+     "pa": 71
     },
     {
      "wl": "L",
-     "score": "77:82",
-     "opponent": "Hapoel Jerusalem",
-     "venue": "H",
-     "date": "14.11. 18:55",
-     "pf": 77,
-     "pa": 82
+     "score": "84:83",
+     "opponent": "Karsiyaka",
+     "venue": "A",
+     "date": "09.11. 16:00",
+     "pf": 83,
+     "pa": 84
     }
    ],
    "next": {
-    "date": "13.12. 18:55",
-    "opponent": "Maccabi Ironi Ramat Gan"
+    "date": "13.12. 15:00",
+    "opponent": "Denizli Basket"
    },
    "note": ""
   },
@@ -1691,6 +1602,77 @@
    "next": {
     "date": "13.12. 11:30",
     "opponent": "Leyma Coruna"
+   },
+   "note": ""
+  },
+  {
+   "name": "Maccabi Tel Aviv",
+   "logo": "logos/06951b3cfab7.png",
+   "league": "Super League",
+   "league_logo": "logos/7af634241793.png",
+   "rank": 5,
+   "record": "4-3",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "76:91",
+     "opponent": "Maccabi Ashdod",
+     "venue": "A",
+     "date": "07.12. 18:55",
+     "pf": 91,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "93:58",
+     "opponent": "Hapoel Holon",
+     "venue": "H",
+     "date": "21.11. 18:55",
+     "pf": 93,
+     "pa": 58
+    },
+    {
+     "wl": "L",
+     "score": "77:82",
+     "opponent": "Hapoel Jerusalem",
+     "venue": "H",
+     "date": "14.11. 18:55",
+     "pf": 77,
+     "pa": 82
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "76:91",
+     "opponent": "Maccabi Ashdod",
+     "venue": "A",
+     "date": "07.12. 18:55",
+     "pf": 91,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "93:58",
+     "opponent": "Hapoel Holon",
+     "venue": "H",
+     "date": "21.11. 18:55",
+     "pf": 93,
+     "pa": 58
+    },
+    {
+     "wl": "L",
+     "score": "77:82",
+     "opponent": "Hapoel Jerusalem",
+     "venue": "H",
+     "date": "14.11. 18:55",
+     "pf": 77,
+     "pa": 82
+    }
+   ],
+   "next": {
+    "date": "13.12. 18:55",
+    "opponent": "Maccabi Ironi Ramat Gan"
    },
    "note": ""
   },
