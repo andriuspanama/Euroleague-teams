@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-12 17:38",
+ "updated": "2026-12-13 07:16",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -8,7 +8,7 @@
    "logo": "logos/a8e763b6b424.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 5,
+   "rank": 6,
    "record": "8-1",
    "last5": [
     {
@@ -97,7 +97,7 @@
    "logo": "logos/9c75fb783005.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 3,
+   "rank": 2,
    "record": "8-1",
    "last5": [
     {
@@ -632,8 +632,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 1,
-   "record": "11-0",
+   "record": "12-0",
    "last5": [
+    {
+     "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
+    },
     {
      "wl": "W",
      "score": "83:104",
@@ -674,6 +683,15 @@
    "games": [
     {
      "wl": "W",
+     "score": "104:126",
+     "opponent": "Breogan",
+     "venue": "A",
+     "date": "12.12. 20:00",
+     "pf": 126,
+     "pa": 104
+    },
+    {
+     "wl": "W",
      "score": "83:104",
      "opponent": "Leyma Coruna",
      "venue": "A",
@@ -710,8 +728,8 @@
     }
    ],
    "next": {
-    "date": "12.12. 20:00",
-    "opponent": "Breogan"
+    "date": "20.12. 18:00",
+    "opponent": "Basket Zaragoza"
    },
    "note": ""
   },
@@ -720,7 +738,7 @@
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
-   "rank": 1,
+   "rank": 2,
    "record": "7-2",
    "last5": [
     {
@@ -809,9 +827,18 @@
    "logo": "logos/fb32ddc6ad65.png",
    "league": "Super League",
    "league_logo": "logos/7af634241793.png",
-   "rank": 2,
-   "record": "6-2",
+   "rank": 3,
+   "record": "6-3",
    "last5": [
+    {
+     "wl": "L",
+     "score": "74:72",
+     "opponent": "Hapoel HaEmek",
+     "venue": "A",
+     "date": "12.12. 17:15",
+     "pf": 72,
+     "pa": 74
+    },
     {
      "wl": "L",
      "score": "92:85",
@@ -850,6 +877,15 @@
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "74:72",
+     "opponent": "Hapoel HaEmek",
+     "venue": "A",
+     "date": "12.12. 17:15",
+     "pf": 72,
+     "pa": 74
+    },
     {
      "wl": "L",
      "score": "92:85",
@@ -1165,9 +1201,18 @@
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 4,
-   "record": "7-3",
+   "rank": 3,
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "63:84",
+     "opponent": "Galatasaray",
+     "venue": "A",
+     "date": "12.12. 17:30",
+     "pf": 84,
+     "pa": 63
+    },
     {
      "wl": "W",
      "score": "86:79",
@@ -1194,20 +1239,20 @@
      "date": "15.11. 17:30",
      "pf": 75,
      "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "87:93",
-     "opponent": "Tofas",
-     "venue": "H",
-     "date": "08.11. 12:30",
-     "pf": 87,
-     "pa": 93
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "63:84",
+     "opponent": "Galatasaray",
+     "venue": "A",
+     "date": "12.12. 17:30",
+     "pf": 84,
+     "pa": 63
+    },
+    {
+     "wl": "W",
      "score": "86:79",
      "opponent": "Turk Telekom",
      "venue": "H",
@@ -1232,15 +1277,6 @@
      "date": "15.11. 17:30",
      "pf": 75,
      "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "87:93",
-     "opponent": "Tofas",
-     "venue": "H",
-     "date": "08.11. 12:30",
-     "pf": 87,
-     "pa": 93
     }
    ],
    "next": {
@@ -1343,7 +1379,7 @@
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 8,
+   "rank": 7,
    "record": "6-4",
    "last5": [
     {
@@ -1461,15 +1497,6 @@
      "date": "15.11. 15:30",
      "pf": 91,
      "pa": 61
-    },
-    {
-     "wl": "W",
-     "score": "73:94",
-     "opponent": "Wurzburg",
-     "venue": "A",
-     "date": "08.11. 17:00",
-     "pf": 94,
-     "pa": 73
     }
    ],
    "games": [
@@ -1499,15 +1526,6 @@
      "date": "15.11. 15:30",
      "pf": 91,
      "pa": 61
-    },
-    {
-     "wl": "W",
-     "score": "73:94",
-     "opponent": "Wurzburg",
-     "venue": "A",
-     "date": "08.11. 17:00",
-     "pf": 94,
-     "pa": 73
     }
    ],
    "next": {
@@ -1681,7 +1699,7 @@
    "logo": "logos/59cea8016204.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 4,
+   "rank": 5,
    "record": "7-3",
    "last5": [
     {
