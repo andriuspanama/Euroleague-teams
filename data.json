@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-18 21:30",
+ "updated": "2026-12-19 03:34",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -682,7 +682,7 @@
    "name": "Paris",
    "logo": "logos/32485d516fe0.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 1,
    "record": "11-1",
    "last5": [
@@ -750,95 +750,6 @@
    "note": ""
   },
   {
-   "name": "Barcelona",
-   "logo": "logos/1bb9853748d7.png",
-   "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 3,
-   "record": "8-4",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "82:112",
-     "opponent": "San Pablo Burgos",
-     "venue": "A",
-     "date": "13.12. 18:00",
-     "pf": 112,
-     "pa": 82
-    },
-    {
-     "wl": "W",
-     "score": "105:75",
-     "opponent": "Forca Lleida",
-     "venue": "H",
-     "date": "08.12. 11:00",
-     "pf": 105,
-     "pa": 75
-    },
-    {
-     "wl": "L",
-     "score": "91:84",
-     "opponent": "Basquet Girona",
-     "venue": "A",
-     "date": "06.12. 11:00",
-     "pf": 84,
-     "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "94:82",
-     "opponent": "Tenerife",
-     "venue": "A",
-     "date": "22.11. 17:00",
-     "pf": 82,
-     "pa": 94
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "82:112",
-     "opponent": "San Pablo Burgos",
-     "venue": "A",
-     "date": "13.12. 18:00",
-     "pf": 112,
-     "pa": 82
-    },
-    {
-     "wl": "W",
-     "score": "105:75",
-     "opponent": "Forca Lleida",
-     "venue": "H",
-     "date": "08.12. 11:00",
-     "pf": 105,
-     "pa": 75
-    },
-    {
-     "wl": "L",
-     "score": "91:84",
-     "opponent": "Basquet Girona",
-     "venue": "A",
-     "date": "06.12. 11:00",
-     "pf": 84,
-     "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "94:82",
-     "opponent": "Tenerife",
-     "venue": "A",
-     "date": "22.11. 17:00",
-     "pf": 82,
-     "pa": 94
-    }
-   ],
-   "next": {
-    "date": "20.12. 16:00",
-    "opponent": "Bilbao"
-   },
-   "note": ""
-  },
-  {
    "name": "Virtus Bologna",
    "logo": "logos/a521f88d4d91.png",
    "league": "Lega A",
@@ -872,15 +783,6 @@
      "date": "22.11. 17:00",
      "pf": 117,
      "pa": 110
-    },
-    {
-     "wl": "W",
-     "score": "75:88",
-     "opponent": "Trento",
-     "venue": "A",
-     "date": "15.11. 18:00",
-     "pf": 88,
-     "pa": 75
     }
    ],
    "games": [
@@ -910,15 +812,6 @@
      "date": "22.11. 17:00",
      "pf": 117,
      "pa": 110
-    },
-    {
-     "wl": "W",
-     "score": "75:88",
-     "opponent": "Trento",
-     "venue": "A",
-     "date": "15.11. 18:00",
-     "pf": 88,
-     "pa": 75
     }
    ],
    "next": {
@@ -1013,6 +906,95 @@
    "next": {
     "date": "19.12. 17:15",
     "opponent": "Maccabi Rishon"
+   },
+   "note": ""
+  },
+  {
+   "name": "Barcelona",
+   "logo": "logos/1bb9853748d7.png",
+   "league": "ACB",
+   "league_logo": "logos/c68ff65a02e9.png",
+   "rank": 3,
+   "record": "8-4",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "82:112",
+     "opponent": "San Pablo Burgos",
+     "venue": "A",
+     "date": "13.12. 18:00",
+     "pf": 112,
+     "pa": 82
+    },
+    {
+     "wl": "W",
+     "score": "105:75",
+     "opponent": "Forca Lleida",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 105,
+     "pa": 75
+    },
+    {
+     "wl": "L",
+     "score": "91:84",
+     "opponent": "Basquet Girona",
+     "venue": "A",
+     "date": "06.12. 11:00",
+     "pf": 84,
+     "pa": 91
+    },
+    {
+     "wl": "L",
+     "score": "94:82",
+     "opponent": "Tenerife",
+     "venue": "A",
+     "date": "22.11. 17:00",
+     "pf": 82,
+     "pa": 94
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "82:112",
+     "opponent": "San Pablo Burgos",
+     "venue": "A",
+     "date": "13.12. 18:00",
+     "pf": 112,
+     "pa": 82
+    },
+    {
+     "wl": "W",
+     "score": "105:75",
+     "opponent": "Forca Lleida",
+     "venue": "H",
+     "date": "08.12. 11:00",
+     "pf": 105,
+     "pa": 75
+    },
+    {
+     "wl": "L",
+     "score": "91:84",
+     "opponent": "Basquet Girona",
+     "venue": "A",
+     "date": "06.12. 11:00",
+     "pf": 84,
+     "pa": 91
+    },
+    {
+     "wl": "L",
+     "score": "94:82",
+     "opponent": "Tenerife",
+     "venue": "A",
+     "date": "22.11. 17:00",
+     "pf": 82,
+     "pa": 94
+    }
+   ],
+   "next": {
+    "date": "20.12. 16:00",
+    "opponent": "Bilbao"
    },
    "note": ""
   },
@@ -1322,7 +1304,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 1,
    "record": "10-1",
    "last5": [
@@ -1446,7 +1428,7 @@
    "name": "Lyon-Villeurbanne",
    "logo": "logos/59cea8016204.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 6,
    "record": "7-4",
    "last5": [
