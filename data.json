@@ -1,7 +1,7 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-20 03:15",
- "comp_logo": "logos/5023133ad812.png",
+ "updated": "2026-12-20 11:29",
+ "comp_logo": "logos/a4426d3c0e5a.png",
  "teams": [
   {
    "name": "Olympiacos",
@@ -69,8 +69,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 11:00",
-    "opponent": "AEK Athens"
+    "date": "27.12. 11:00",
+    "opponent": "Mykonos"
    },
    "note": ""
   },
@@ -78,7 +78,7 @@
    "name": "Fenerbahce",
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 3,
    "record": "8-3",
    "last5": [
@@ -1091,7 +1091,7 @@
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 2,
    "record": "8-3",
    "last5": [
@@ -1242,8 +1242,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 11:30",
-    "opponent": "MoraBanc Andorra"
+    "date": "27.12. 11:00",
+    "opponent": "Breogan"
    },
    "note": ""
   },
@@ -1251,7 +1251,7 @@
    "name": "Besiktas",
    "logo": "logos/2c1420f05f20.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 9,
    "record": "7-4",
    "last5": [
