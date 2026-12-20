@@ -1,16 +1,25 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-20 11:29",
- "comp_logo": "logos/a4426d3c0e5a.png",
+ "updated": "2026-12-20 16:40",
+ "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
    "name": "Olympiacos",
    "logo": "logos/a8e763b6b424.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 6,
-   "record": "9-1",
+   "rank": 4,
+   "record": "10-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "67:75",
+     "opponent": "AEK Athens",
+     "venue": "A",
+     "date": "20.12. 11:00",
+     "pf": 75,
+     "pa": 67
+    },
     {
      "wl": "W",
      "score": "76:61",
@@ -40,6 +49,15 @@
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "67:75",
+     "opponent": "AEK Athens",
+     "venue": "A",
+     "date": "20.12. 11:00",
+     "pf": 75,
+     "pa": 67
+    },
     {
      "wl": "W",
      "score": "76:61",
@@ -79,9 +97,18 @@
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 3,
-   "record": "8-3",
+   "rank": 2,
+   "record": "9-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "72:70",
+     "opponent": "Turk Telekom",
+     "venue": "H",
+     "date": "20.12. 12:30",
+     "pf": 72,
+     "pa": 70
+    },
     {
      "wl": "W",
      "score": "91:101",
@@ -113,6 +140,15 @@
    "games": [
     {
      "wl": "W",
+     "score": "72:70",
+     "opponent": "Turk Telekom",
+     "venue": "H",
+     "date": "20.12. 12:30",
+     "pf": 72,
+     "pa": 70
+    },
+    {
+     "wl": "W",
      "score": "91:101",
      "opponent": "Bordo Bandirma",
      "venue": "A",
@@ -140,8 +176,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 12:30",
-    "opponent": "Turk Telekom"
+    "date": "26.12. 10:00",
+    "opponent": "Denizli Basket"
    },
    "note": ""
   },
@@ -150,7 +186,7 @@
    "logo": "logos/9c75fb783005.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 2,
+   "rank": 3,
    "record": "9-1",
    "last5": [
     {
@@ -222,8 +258,17 @@
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
    "rank": 2,
-   "record": "9-3",
+   "record": "9-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "91:97",
+     "opponent": "Tenerife",
+     "venue": "H",
+     "date": "20.12. 11:30",
+     "pf": 91,
+     "pa": 97
+    },
     {
      "wl": "W",
      "score": "76:106",
@@ -263,6 +308,15 @@
    ],
    "games": [
     {
+     "wl": "L",
+     "score": "91:97",
+     "opponent": "Tenerife",
+     "venue": "H",
+     "date": "20.12. 11:30",
+     "pf": 91,
+     "pa": 97
+    },
+    {
      "wl": "W",
      "score": "76:106",
      "opponent": "Manresa",
@@ -300,8 +354,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 11:30",
-    "opponent": "Tenerife"
+    "date": "27.12. 18:00",
+    "opponent": "Basquet Girona"
    },
    "note": ""
   },
@@ -381,9 +435,18 @@
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
-   "rank": 4,
-   "record": "7-2",
+   "rank": 2,
+   "record": "8-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "97:77",
+     "opponent": "FMP Beograd",
+     "venue": "H",
+     "date": "20.12. 12:00",
+     "pf": 97,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "78:77",
@@ -414,6 +477,15 @@
    ],
    "games": [
     {
+     "wl": "W",
+     "score": "97:77",
+     "opponent": "FMP Beograd",
+     "venue": "H",
+     "date": "20.12. 12:00",
+     "pf": 97,
+     "pa": 77
+    },
+    {
      "wl": "L",
      "score": "78:77",
      "opponent": "Cedevita Olimpija",
@@ -442,8 +514,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 12:00",
-    "opponent": "FMP Beograd"
+    "date": "27.12. 15:00",
+    "opponent": "Slovan Bratislava"
    },
    "note": ""
   },
@@ -673,8 +745,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 14:50",
-    "opponent": "Nevezis"
+    "date": "26.12. 14:50",
+    "opponent": "Jonava"
    },
    "note": ""
   },
@@ -932,7 +1004,7 @@
    "logo": "logos/1bb9853748d7.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 3,
+   "rank": 5,
    "record": "8-4",
    "last5": [
     {
@@ -1011,8 +1083,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 16:00",
-    "opponent": "Bilbao"
+    "date": "27.12. 20:00",
+    "opponent": "Real Madrid"
    },
    "note": ""
   },
@@ -1082,8 +1154,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 15:00",
-    "opponent": "Venezia"
+    "date": "27.12. 15:00",
+    "opponent": "Maxima Roma"
    },
    "note": ""
   },
@@ -1092,7 +1164,7 @@
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 2,
+   "rank": 4,
    "record": "8-3",
    "last5": [
     {
@@ -1153,8 +1225,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 15:00",
-    "opponent": "Bahcesehir Kol."
+    "date": "26.12. 17:30",
+    "opponent": "Cayirova"
    },
    "note": ""
   },
@@ -1163,9 +1235,18 @@
    "logo": "logos/98ab31536eee.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 4,
-   "record": "8-4",
+   "rank": 3,
+   "record": "9-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "100:81",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "20.12. 11:30",
+     "pf": 100,
+     "pa": 81
+    },
     {
      "wl": "W",
      "score": "91:99",
@@ -1204,6 +1285,15 @@
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "100:81",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "20.12. 11:30",
+     "pf": 100,
+     "pa": 81
+    },
     {
      "wl": "W",
      "score": "91:99",
@@ -1324,8 +1414,17 @@
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
    "rank": 1,
-   "record": "10-1",
+   "record": "11-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "65:97",
+     "opponent": "Jena",
+     "venue": "A",
+     "date": "20.12. 14:00",
+     "pf": 97,
+     "pa": 65
+    },
     {
      "wl": "W",
      "score": "78:72",
@@ -1348,6 +1447,15 @@
    "games": [
     {
      "wl": "W",
+     "score": "65:97",
+     "opponent": "Jena",
+     "venue": "A",
+     "date": "20.12. 14:00",
+     "pf": 97,
+     "pa": 65
+    },
+    {
+     "wl": "W",
      "score": "78:72",
      "opponent": "Bonn",
      "venue": "H",
@@ -1366,8 +1474,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 14:00",
-    "opponent": "Jena"
+    "date": "26.12. 14:00",
+    "opponent": "Phoenix Hagen"
    },
    "note": ""
   },
@@ -1437,8 +1545,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 16:30",
-    "opponent": "Hapoel HaEmek"
+    "date": "26.12. 16:15",
+    "opponent": "Nes Ziona"
    },
    "note": ""
   },
@@ -1508,8 +1616,8 @@
     }
    ],
    "next": {
-    "date": "20.12. 15:30",
-    "opponent": "Nanterre"
+    "date": "26.12. 19:30",
+    "opponent": "Dijon"
    },
    "note": ""
   }
