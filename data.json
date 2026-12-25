@@ -1,7 +1,7 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-25 09:47",
- "comp_logo": "logos/5023133ad812.png",
+ "updated": "2026-12-25 18:13",
+ "comp_logo": "logos/a4426d3c0e5a.png",
  "teams": [
   {
    "name": "Olympiacos",
@@ -365,8 +365,17 @@
    "league": "Adrijos lyga",
    "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
-   "record": "10-1",
+   "record": "11-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "100:70",
+     "opponent": "KK Bosna",
+     "venue": "H",
+     "date": "25.12. 15:30",
+     "pf": 100,
+     "pa": 70
+    },
     {
      "wl": "W",
      "score": "67:77",
@@ -393,20 +402,20 @@
      "date": "06.12. 18:00",
      "pf": 82,
      "pa": 80
-    },
-    {
-     "wl": "L",
-     "score": "78:76",
-     "opponent": "Partizan Mozzart Bet",
-     "venue": "A",
-     "date": "22.11. 18:30",
-     "pf": 76,
-     "pa": 78
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "100:70",
+     "opponent": "KK Bosna",
+     "venue": "H",
+     "date": "25.12. 15:30",
+     "pf": 100,
+     "pa": 70
+    },
+    {
+     "wl": "W",
      "score": "67:77",
      "opponent": "Vienna Basket",
      "venue": "A",
@@ -431,20 +440,11 @@
      "date": "06.12. 18:00",
      "pf": 82,
      "pa": 80
-    },
-    {
-     "wl": "L",
-     "score": "78:76",
-     "opponent": "Partizan Mozzart Bet",
-     "venue": "A",
-     "date": "22.11. 18:30",
-     "pf": 76,
-     "pa": 78
     }
    ],
    "next": {
-    "date": "25.12. 15:30",
-    "opponent": "KK Bosna"
+    "date": "04.01.2027",
+    "opponent": "Vienna Basket"
    },
    "note": ""
   },
@@ -950,10 +950,19 @@
    "name": "Hapoel Tel Aviv",
    "logo": "logos/fb32ddc6ad65.png",
    "league": "Super League",
-   "league_logo": "logos/07d3791c1460.png",
+   "league_logo": "logos/7af634241793.png",
    "rank": 2,
-   "record": "7-3",
+   "record": "8-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "77:75",
+     "opponent": "Galil Elyon",
+     "venue": "H",
+     "date": "25.12. 11:00",
+     "pf": 77,
+     "pa": 75
+    },
     {
      "wl": "W",
      "score": "78:86",
@@ -994,6 +1003,15 @@
    "games": [
     {
      "wl": "W",
+     "score": "77:75",
+     "opponent": "Galil Elyon",
+     "venue": "H",
+     "date": "25.12. 11:00",
+     "pf": 77,
+     "pa": 75
+    },
+    {
+     "wl": "W",
      "score": "78:86",
      "opponent": "Maccabi Rishon",
      "venue": "A",
@@ -1030,8 +1048,8 @@
     }
    ],
    "next": {
-    "date": "25.12. 11:00",
-    "opponent": "Galil Elyon"
+    "date": "03.01.2027",
+    "opponent": "Maccabi Ironi Ramat Gan"
    },
    "note": ""
   },
@@ -1484,7 +1502,7 @@
    "name": "Maccabi Tel Aviv",
    "logo": "logos/06951b3cfab7.png",
    "league": "Super League",
-   "league_logo": "logos/07d3791c1460.png",
+   "league_logo": "logos/7af634241793.png",
    "rank": 4,
    "record": "5-4",
    "last5": [
