@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-26 21:18",
+ "updated": "2026-12-27 03:53",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -618,6 +618,15 @@
    "last5": [
     {
      "wl": "W",
+     "score": "109:104",
+     "opponent": "Tortona",
+     "venue": "H",
+     "date": "26.12. 19:00",
+     "pf": 109,
+     "pa": 104
+    },
+    {
+     "wl": "W",
      "score": "78:107",
      "opponent": "Reggiana",
      "venue": "A",
@@ -642,20 +651,20 @@
      "date": "07.12. 19:00",
      "pf": 100,
      "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "117:110",
-     "opponent": "BC Roma",
-     "venue": "H",
-     "date": "22.11. 17:00",
-     "pf": 117,
-     "pa": 110
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "109:104",
+     "opponent": "Tortona",
+     "venue": "H",
+     "date": "26.12. 19:00",
+     "pf": 109,
+     "pa": 104
+    },
+    {
+     "wl": "W",
      "score": "78:107",
      "opponent": "Reggiana",
      "venue": "A",
@@ -680,15 +689,6 @@
      "date": "07.12. 19:00",
      "pf": 100,
      "pa": 80
-    },
-    {
-     "wl": "W",
-     "score": "117:110",
-     "opponent": "BC Roma",
-     "venue": "H",
-     "date": "22.11. 17:00",
-     "pf": 117,
-     "pa": 110
     }
    ],
    "next": {
@@ -1609,7 +1609,7 @@
    "name": "Bayern",
    "logo": "logos/50c0ab79aba2.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 1,
    "record": "11-2",
    "last5": [
@@ -1681,9 +1681,18 @@
    "logo": "logos/59cea8016204.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 5,
-   "record": "8-4",
+   "rank": 6,
+   "record": "8-5",
    "last5": [
+    {
+     "wl": "L",
+     "score": "77:86",
+     "opponent": "Dijon",
+     "venue": "H",
+     "date": "26.12. 19:30",
+     "pf": 77,
+     "pa": 86
+    },
     {
      "wl": "W",
      "score": "80:74",
@@ -1713,6 +1722,15 @@
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "77:86",
+     "opponent": "Dijon",
+     "venue": "H",
+     "date": "26.12. 19:30",
+     "pf": 77,
+     "pa": 86
+    },
     {
      "wl": "W",
      "score": "80:74",
