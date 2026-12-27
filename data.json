@@ -1,16 +1,25 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-27 12:31",
- "comp_logo": "logos/5023133ad812.png",
+ "updated": "2026-12-27 19:22",
+ "comp_logo": "logos/a4426d3c0e5a.png",
  "teams": [
   {
    "name": "Olympiacos",
    "logo": "logos/a8e763b6b424.png",
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 3,
-   "record": "10-1",
+   "rank": 2,
+   "record": "11-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "82:63",
+     "opponent": "Mykonos",
+     "venue": "H",
+     "date": "27.12. 11:00",
+     "pf": 82,
+     "pa": 63
+    },
     {
      "wl": "W",
      "score": "67:75",
@@ -37,20 +46,20 @@
      "date": "06.12. 15:30",
      "pf": 88,
      "pa": 69
-    },
-    {
-     "wl": "W",
-     "score": "75:81",
-     "opponent": "AS Karditsas",
-     "venue": "A",
-     "date": "22.11. 13:00",
-     "pf": 81,
-     "pa": 75
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "82:63",
+     "opponent": "Mykonos",
+     "venue": "H",
+     "date": "27.12. 11:00",
+     "pf": 82,
+     "pa": 63
+    },
+    {
+     "wl": "W",
      "score": "67:75",
      "opponent": "AEK Athens",
      "venue": "A",
@@ -75,15 +84,6 @@
      "date": "06.12. 15:30",
      "pf": 88,
      "pa": 69
-    },
-    {
-     "wl": "W",
-     "score": "75:81",
-     "opponent": "AS Karditsas",
-     "venue": "A",
-     "date": "22.11. 13:00",
-     "pf": 81,
-     "pa": 75
     }
    ],
    "next": {
@@ -187,8 +187,17 @@
    "league": "Basket League",
    "league_logo": "logos/21f5bcd543ba.png",
    "rank": 1,
-   "record": "10-1",
+   "record": "11-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "75:76",
+     "opponent": "PAOK",
+     "venue": "A",
+     "date": "27.12. 15:30",
+     "pf": 76,
+     "pa": 75
+    },
     {
      "wl": "W",
      "score": "86:68",
@@ -214,21 +223,21 @@
      "venue": "A",
      "date": "06.12. 12:00",
      "pf": 89,
-     "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "85:72",
-     "opponent": "Maroussi",
-     "venue": "H",
-     "date": "21.11. 15:30",
-     "pf": 85,
      "pa": 72
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "75:76",
+     "opponent": "PAOK",
+     "venue": "A",
+     "date": "27.12. 15:30",
+     "pf": 76,
+     "pa": 75
+    },
+    {
+     "wl": "W",
      "score": "86:68",
      "opponent": "Doxa Lefkadas",
      "venue": "H",
@@ -253,20 +262,11 @@
      "date": "06.12. 12:00",
      "pf": 89,
      "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "85:72",
-     "opponent": "Maroussi",
-     "venue": "H",
-     "date": "21.11. 15:30",
-     "pf": 85,
-     "pa": 72
     }
    ],
    "next": {
-    "date": "27.12. 15:30",
-    "opponent": "PAOK"
+    "date": "03.01.2027",
+    "opponent": "Olympiacos"
    },
    "note": ""
   },
@@ -275,7 +275,7 @@
    "logo": "logos/ee8c4a8d6a89.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 2,
+   "rank": 4,
    "record": "9-4",
    "last5": [
     {
@@ -354,8 +354,8 @@
     }
    ],
    "next": {
-    "date": "27.12. 18:00",
-    "opponent": "Basquet Girona"
+    "date": "02.01.2027",
+    "opponent": "Obradoiro CAB"
    },
    "note": ""
   },
@@ -363,7 +363,7 @@
    "name": "Dubai",
    "logo": "logos/8f361860857d.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
    "record": "11-1",
    "last5": [
@@ -452,10 +452,19 @@
    "name": "Crvena Zvezda Meridianbet",
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 2,
-   "record": "8-2",
+   "record": "9-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "53:61",
+     "opponent": "Slovan Bratislava",
+     "venue": "A",
+     "date": "27.12. 15:00",
+     "pf": 61,
+     "pa": 53
+    },
     {
      "wl": "W",
      "score": "97:77",
@@ -487,6 +496,15 @@
    "games": [
     {
      "wl": "W",
+     "score": "53:61",
+     "opponent": "Slovan Bratislava",
+     "venue": "A",
+     "date": "27.12. 15:00",
+     "pf": 61,
+     "pa": 53
+    },
+    {
+     "wl": "W",
      "score": "97:77",
      "opponent": "FMP Beograd",
      "venue": "H",
@@ -514,8 +532,8 @@
     }
    ],
    "next": {
-    "date": "27.12. 15:00",
-    "opponent": "Slovan Bratislava"
+    "date": "03.01.2027",
+    "opponent": "Cibona"
    },
    "note": ""
   },
@@ -701,7 +719,7 @@
    "name": "Partizan Mozzart Bet",
    "logo": "logos/b85eb70fe82f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 2,
    "record": "9-2",
    "last5": [
@@ -1165,9 +1183,18 @@
    "logo": "logos/8ba53e5cb6fd.png",
    "league": "Lega A",
    "league_logo": "logos/a535f34abeaf.png",
-   "rank": 4,
-   "record": "8-4",
+   "rank": 3,
+   "record": "9-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "97:96",
+     "opponent": "Maxima Roma",
+     "venue": "H",
+     "date": "27.12. 15:00",
+     "pf": 97,
+     "pa": 96
+    },
     {
      "wl": "L",
      "score": "90:85",
@@ -1194,19 +1221,19 @@
      "date": "06.12. 16:30",
      "pf": 95,
      "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "83:80",
-     "opponent": "Tortona",
-     "venue": "A",
-     "date": "22.11. 15:00",
-     "pf": 80,
-     "pa": 83
     }
    ],
    "games": [
     {
+     "wl": "W",
+     "score": "97:96",
+     "opponent": "Maxima Roma",
+     "venue": "H",
+     "date": "27.12. 15:00",
+     "pf": 97,
+     "pa": 96
+    },
+    {
      "wl": "L",
      "score": "90:85",
      "opponent": "Venezia",
@@ -1232,20 +1259,11 @@
      "date": "06.12. 16:30",
      "pf": 95,
      "pa": 77
-    },
-    {
-     "wl": "L",
-     "score": "83:80",
-     "opponent": "Tortona",
-     "venue": "A",
-     "date": "22.11. 15:00",
-     "pf": 80,
-     "pa": 83
     }
    ],
    "next": {
-    "date": "27.12. 15:00",
-    "opponent": "Maxima Roma"
+    "date": "02.01.2027",
+    "opponent": "Varese"
    },
    "note": ""
   },
@@ -1343,9 +1361,18 @@
    "logo": "logos/98ab31536eee.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 3,
-   "record": "9-4",
+   "rank": 2,
+   "record": "10-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "102:84",
+     "opponent": "Breogan",
+     "venue": "H",
+     "date": "27.12. 11:00",
+     "pf": 102,
+     "pa": 84
+    },
     {
      "wl": "W",
      "score": "100:81",
@@ -1384,6 +1411,15 @@
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "102:84",
+     "opponent": "Breogan",
+     "venue": "H",
+     "date": "27.12. 11:00",
+     "pf": 102,
+     "pa": 84
+    },
     {
      "wl": "W",
      "score": "100:81",
