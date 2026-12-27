@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-27 03:53",
+ "updated": "2026-12-27 12:31",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -87,8 +87,8 @@
     }
    ],
    "next": {
-    "date": "27.12. 11:00",
-    "opponent": "Mykonos"
+    "date": "03.01.2027",
+    "opponent": "Panathinaikos"
    },
    "note": ""
   },
@@ -363,7 +363,7 @@
    "name": "Dubai",
    "logo": "logos/8f361860857d.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 1,
    "record": "11-1",
    "last5": [
@@ -452,7 +452,7 @@
    "name": "Crvena Zvezda Meridianbet",
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 2,
    "record": "8-2",
    "last5": [
@@ -701,7 +701,7 @@
    "name": "Partizan Mozzart Bet",
    "logo": "logos/b85eb70fe82f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 2,
    "record": "9-2",
    "last5": [
@@ -1422,8 +1422,8 @@
     }
    ],
    "next": {
-    "date": "27.12. 11:00",
-    "opponent": "Breogan"
+    "date": "03.01.2027",
+    "opponent": "Barcelona"
    },
    "note": ""
   },
