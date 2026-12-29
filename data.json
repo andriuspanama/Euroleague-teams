@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-29 14:25",
+ "updated": "2026-12-29 21:41",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -96,7 +96,7 @@
    "name": "Fenerbahce",
    "logo": "logos/ce0512d2b115.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 2,
    "record": "10-3",
    "last5": [
@@ -178,95 +178,6 @@
    "next": {
     "date": "02.01.2027",
     "opponent": "Galatasaray"
-   },
-   "note": ""
-  },
-  {
-   "name": "Panathinaikos",
-   "logo": "logos/9c75fb783005.png",
-   "league": "Basket League",
-   "league_logo": "logos/21f5bcd543ba.png",
-   "rank": 1,
-   "record": "11-1",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "75:76",
-     "opponent": "PAOK",
-     "venue": "A",
-     "date": "27.12. 15:30",
-     "pf": 76,
-     "pa": 75
-    },
-    {
-     "wl": "W",
-     "score": "86:68",
-     "opponent": "Doxa Lefkadas",
-     "venue": "H",
-     "date": "20.12. 18:00",
-     "pf": 86,
-     "pa": 68
-    },
-    {
-     "wl": "W",
-     "score": "100:93",
-     "opponent": "Iraklis",
-     "venue": "H",
-     "date": "13.12. 14:00",
-     "pf": 100,
-     "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "72:89",
-     "opponent": "Mykonos",
-     "venue": "A",
-     "date": "06.12. 12:00",
-     "pf": 89,
-     "pa": 72
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "75:76",
-     "opponent": "PAOK",
-     "venue": "A",
-     "date": "27.12. 15:30",
-     "pf": 76,
-     "pa": 75
-    },
-    {
-     "wl": "W",
-     "score": "86:68",
-     "opponent": "Doxa Lefkadas",
-     "venue": "H",
-     "date": "20.12. 18:00",
-     "pf": 86,
-     "pa": 68
-    },
-    {
-     "wl": "W",
-     "score": "100:93",
-     "opponent": "Iraklis",
-     "venue": "H",
-     "date": "13.12. 14:00",
-     "pf": 100,
-     "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "72:89",
-     "opponent": "Mykonos",
-     "venue": "A",
-     "date": "06.12. 12:00",
-     "pf": 89,
-     "pa": 72
-    }
-   ],
-   "next": {
-    "date": "03.01.2027",
-    "opponent": "Olympiacos"
    },
    "note": ""
   },
@@ -463,6 +374,95 @@
    "next": {
     "date": "04.01.2027",
     "opponent": "Vienna Basket"
+   },
+   "note": ""
+  },
+  {
+   "name": "Panathinaikos",
+   "logo": "logos/9c75fb783005.png",
+   "league": "Basket League",
+   "league_logo": "logos/21f5bcd543ba.png",
+   "rank": 1,
+   "record": "11-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "75:76",
+     "opponent": "PAOK",
+     "venue": "A",
+     "date": "27.12. 15:30",
+     "pf": 76,
+     "pa": 75
+    },
+    {
+     "wl": "W",
+     "score": "86:68",
+     "opponent": "Doxa Lefkadas",
+     "venue": "H",
+     "date": "20.12. 18:00",
+     "pf": 86,
+     "pa": 68
+    },
+    {
+     "wl": "W",
+     "score": "100:93",
+     "opponent": "Iraklis",
+     "venue": "H",
+     "date": "13.12. 14:00",
+     "pf": 100,
+     "pa": 93
+    },
+    {
+     "wl": "W",
+     "score": "72:89",
+     "opponent": "Mykonos",
+     "venue": "A",
+     "date": "06.12. 12:00",
+     "pf": 89,
+     "pa": 72
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "75:76",
+     "opponent": "PAOK",
+     "venue": "A",
+     "date": "27.12. 15:30",
+     "pf": 76,
+     "pa": 75
+    },
+    {
+     "wl": "W",
+     "score": "86:68",
+     "opponent": "Doxa Lefkadas",
+     "venue": "H",
+     "date": "20.12. 18:00",
+     "pf": 86,
+     "pa": 68
+    },
+    {
+     "wl": "W",
+     "score": "100:93",
+     "opponent": "Iraklis",
+     "venue": "H",
+     "date": "13.12. 14:00",
+     "pf": 100,
+     "pa": 93
+    },
+    {
+     "wl": "W",
+     "score": "72:89",
+     "opponent": "Mykonos",
+     "venue": "A",
+     "date": "06.12. 12:00",
+     "pf": 89,
+     "pa": 72
+    }
+   ],
+   "next": {
+    "date": "03.01.2027",
+    "opponent": "Olympiacos"
    },
    "note": ""
   },
@@ -1325,7 +1325,7 @@
    "name": "Anadolu Efes",
    "logo": "logos/305eb70ac696.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 3,
    "record": "10-3",
    "last5": [
@@ -1407,6 +1407,95 @@
    "next": {
     "date": "03.01.2027",
     "opponent": "Karsiyaka"
+   },
+   "note": ""
+  },
+  {
+   "name": "Besiktas",
+   "logo": "logos/2c1420f05f20.png",
+   "league": "Super Lig",
+   "league_logo": "logos/883974099325.png",
+   "rank": 4,
+   "record": "9-4",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "101:87",
+     "opponent": "Korfez Basket",
+     "venue": "H",
+     "date": "26.12. 15:00",
+     "pf": 101,
+     "pa": 87
+    },
+    {
+     "wl": "W",
+     "score": "92:98",
+     "opponent": "Esenler Erokspor",
+     "venue": "A",
+     "date": "20.12. 17:30",
+     "pf": 98,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "76:71",
+     "opponent": "Denizli Basket",
+     "venue": "H",
+     "date": "13.12. 15:00",
+     "pf": 76,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "80:87",
+     "opponent": "Bordo Bandirma",
+     "venue": "A",
+     "date": "07.12. 16:00",
+     "pf": 87,
+     "pa": 80
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "101:87",
+     "opponent": "Korfez Basket",
+     "venue": "H",
+     "date": "26.12. 15:00",
+     "pf": 101,
+     "pa": 87
+    },
+    {
+     "wl": "W",
+     "score": "92:98",
+     "opponent": "Esenler Erokspor",
+     "venue": "A",
+     "date": "20.12. 17:30",
+     "pf": 98,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "76:71",
+     "opponent": "Denizli Basket",
+     "venue": "H",
+     "date": "13.12. 15:00",
+     "pf": 76,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "80:87",
+     "opponent": "Bordo Bandirma",
+     "venue": "A",
+     "date": "07.12. 16:00",
+     "pf": 87,
+     "pa": 80
+    }
+   ],
+   "next": {
+    "date": "03.01.2027",
+    "opponent": "Petkim Spor"
    },
    "note": ""
   },
@@ -1518,91 +1607,91 @@
    "note": ""
   },
   {
-   "name": "Besiktas",
-   "logo": "logos/2c1420f05f20.png",
-   "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
-   "rank": 4,
-   "record": "9-4",
+   "name": "Bayern",
+   "logo": "logos/50c0ab79aba2.png",
+   "league": "BBL",
+   "league_logo": "logos/98572a4b17ba.png",
+   "rank": 1,
+   "record": "12-2",
    "last5": [
     {
      "wl": "W",
-     "score": "101:87",
-     "opponent": "Korfez Basket",
+     "score": "96:90",
+     "opponent": "Ludwigsburg",
      "venue": "H",
-     "date": "26.12. 15:00",
-     "pf": 101,
-     "pa": 87
+     "date": "28.12. 19:00",
+     "pf": 96,
+     "pa": 90
     },
     {
-     "wl": "W",
-     "score": "92:98",
-     "opponent": "Esenler Erokspor",
+     "wl": "L",
+     "score": "93:91",
+     "opponent": "Phoenix Hagen",
      "venue": "A",
-     "date": "20.12. 17:30",
-     "pf": 98,
-     "pa": 92
+     "date": "26.12. 14:00",
+     "pf": 91,
+     "pa": 93
     },
     {
      "wl": "W",
-     "score": "76:71",
-     "opponent": "Denizli Basket",
+     "score": "65:97",
+     "opponent": "Jena",
+     "venue": "A",
+     "date": "20.12. 14:00",
+     "pf": 97,
+     "pa": 65
+    },
+    {
+     "wl": "W",
+     "score": "78:72",
+     "opponent": "Bonn",
      "venue": "H",
-     "date": "13.12. 15:00",
-     "pf": 76,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "80:87",
-     "opponent": "Bordo Bandirma",
-     "venue": "A",
-     "date": "07.12. 16:00",
-     "pf": 87,
-     "pa": 80
+     "date": "06.12. 17:00",
+     "pf": 78,
+     "pa": 72
     }
    ],
    "games": [
     {
      "wl": "W",
-     "score": "101:87",
-     "opponent": "Korfez Basket",
+     "score": "96:90",
+     "opponent": "Ludwigsburg",
      "venue": "H",
-     "date": "26.12. 15:00",
-     "pf": 101,
-     "pa": 87
+     "date": "28.12. 19:00",
+     "pf": 96,
+     "pa": 90
     },
     {
-     "wl": "W",
-     "score": "92:98",
-     "opponent": "Esenler Erokspor",
+     "wl": "L",
+     "score": "93:91",
+     "opponent": "Phoenix Hagen",
      "venue": "A",
-     "date": "20.12. 17:30",
-     "pf": 98,
-     "pa": 92
+     "date": "26.12. 14:00",
+     "pf": 91,
+     "pa": 93
     },
     {
      "wl": "W",
-     "score": "76:71",
-     "opponent": "Denizli Basket",
+     "score": "65:97",
+     "opponent": "Jena",
+     "venue": "A",
+     "date": "20.12. 14:00",
+     "pf": 97,
+     "pa": 65
+    },
+    {
+     "wl": "W",
+     "score": "78:72",
+     "opponent": "Bonn",
      "venue": "H",
-     "date": "13.12. 15:00",
-     "pf": 76,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "80:87",
-     "opponent": "Bordo Bandirma",
-     "venue": "A",
-     "date": "07.12. 16:00",
-     "pf": 87,
-     "pa": 80
+     "date": "06.12. 17:00",
+     "pf": 78,
+     "pa": 72
     }
    ],
    "next": {
-    "date": "03.01.2027",
-    "opponent": "Petkim Spor"
+    "date": "02.01.2027",
+    "opponent": "Ulm"
    },
    "note": ""
   },
@@ -1692,95 +1781,6 @@
    "next": {
     "date": "02.01.2027",
     "opponent": "Hapoel Beer Sheva"
-   },
-   "note": ""
-  },
-  {
-   "name": "Bayern",
-   "logo": "logos/50c0ab79aba2.png",
-   "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
-   "rank": 1,
-   "record": "12-2",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "96:90",
-     "opponent": "Ludwigsburg",
-     "venue": "H",
-     "date": "28.12. 19:00",
-     "pf": 96,
-     "pa": 90
-    },
-    {
-     "wl": "L",
-     "score": "93:91",
-     "opponent": "Phoenix Hagen",
-     "venue": "A",
-     "date": "26.12. 14:00",
-     "pf": 91,
-     "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "65:97",
-     "opponent": "Jena",
-     "venue": "A",
-     "date": "20.12. 14:00",
-     "pf": 97,
-     "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "78:72",
-     "opponent": "Bonn",
-     "venue": "H",
-     "date": "06.12. 17:00",
-     "pf": 78,
-     "pa": 72
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "96:90",
-     "opponent": "Ludwigsburg",
-     "venue": "H",
-     "date": "28.12. 19:00",
-     "pf": 96,
-     "pa": 90
-    },
-    {
-     "wl": "L",
-     "score": "93:91",
-     "opponent": "Phoenix Hagen",
-     "venue": "A",
-     "date": "26.12. 14:00",
-     "pf": 91,
-     "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "65:97",
-     "opponent": "Jena",
-     "venue": "A",
-     "date": "20.12. 14:00",
-     "pf": 97,
-     "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "78:72",
-     "opponent": "Bonn",
-     "venue": "H",
-     "date": "06.12. 17:00",
-     "pf": 78,
-     "pa": 72
-    }
-   ],
-   "next": {
-    "date": "02.01.2027",
-    "opponent": "Ulm"
    },
    "note": ""
   },
