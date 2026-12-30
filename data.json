@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2026-12-29 21:41",
+ "updated": "2026-12-30 04:37",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -556,6 +556,255 @@
    "note": ""
   },
   {
+   "name": "Partizan Mozzart Bet",
+   "logo": "logos/b85eb70fe82f.png",
+   "league": "Adrijos lyga",
+   "league_logo": "logos/9cba694f5f88.png",
+   "rank": 2,
+   "record": "9-2",
+   "last5": [
+    {
+     "wl": "L",
+     "score": "78:75",
+     "opponent": "Cluj-Napoca",
+     "venue": "A",
+     "date": "26.12. 15:00",
+     "pf": 75,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "79:94",
+     "opponent": "Mega Basket",
+     "venue": "A",
+     "date": "20.12. 18:30",
+     "pf": 94,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "71:102",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "05.12. 19:00",
+     "pf": 102,
+     "pa": 71
+    }
+   ],
+   "games": [
+    {
+     "wl": "L",
+     "score": "78:75",
+     "opponent": "Cluj-Napoca",
+     "venue": "A",
+     "date": "26.12. 15:00",
+     "pf": 75,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "79:94",
+     "opponent": "Mega Basket",
+     "venue": "A",
+     "date": "20.12. 18:30",
+     "pf": 94,
+     "pa": 79
+    },
+    {
+     "wl": "W",
+     "score": "71:102",
+     "opponent": "Perspektiva Ilirija",
+     "venue": "A",
+     "date": "05.12. 19:00",
+     "pf": 102,
+     "pa": 71
+    }
+   ],
+   "next": {
+    "date": "03.01.2027",
+    "opponent": "Studentski Centar"
+   },
+   "note": ""
+  },
+  {
+   "name": "Virtus Bologna",
+   "logo": "logos/a521f88d4d91.png",
+   "league": "Lega A",
+   "league_logo": "logos/a535f34abeaf.png",
+   "rank": 1,
+   "record": "12-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "109:104",
+     "opponent": "Tortona",
+     "venue": "H",
+     "date": "26.12. 19:00",
+     "pf": 109,
+     "pa": 104
+    },
+    {
+     "wl": "W",
+     "score": "78:107",
+     "opponent": "Reggiana",
+     "venue": "A",
+     "date": "20.12. 18:30",
+     "pf": 107,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "90:78",
+     "opponent": "Udine",
+     "venue": "H",
+     "date": "13.12. 17:15",
+     "pf": 90,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "80:100",
+     "opponent": "Treviso",
+     "venue": "A",
+     "date": "07.12. 19:00",
+     "pf": 100,
+     "pa": 80
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "109:104",
+     "opponent": "Tortona",
+     "venue": "H",
+     "date": "26.12. 19:00",
+     "pf": 109,
+     "pa": 104
+    },
+    {
+     "wl": "W",
+     "score": "78:107",
+     "opponent": "Reggiana",
+     "venue": "A",
+     "date": "20.12. 18:30",
+     "pf": 107,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "90:78",
+     "opponent": "Udine",
+     "venue": "H",
+     "date": "13.12. 17:15",
+     "pf": 90,
+     "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "80:100",
+     "opponent": "Treviso",
+     "venue": "A",
+     "date": "07.12. 19:00",
+     "pf": 100,
+     "pa": 80
+    }
+   ],
+   "next": {
+    "date": "03.01.2027",
+    "opponent": "Basket Napoli"
+   },
+   "note": ""
+  },
+  {
+   "name": "Paris",
+   "logo": "logos/32485d516fe0.png",
+   "league": "LNB",
+   "league_logo": "logos/c611aab280e5.png",
+   "rank": 1,
+   "record": "13-1",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "120:92",
+     "opponent": "Saint Quentin",
+     "venue": "H",
+     "date": "26.12. 17:30",
+     "pf": 120,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "97:68",
+     "opponent": "Dijon",
+     "venue": "H",
+     "date": "20.12. 18:00",
+     "pf": 97,
+     "pa": 68
+    },
+    {
+     "wl": "W",
+     "score": "89:108",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "A",
+     "date": "13.12. 18:00",
+     "pf": 108,
+     "pa": 89
+    },
+    {
+     "wl": "W",
+     "score": "82:87",
+     "opponent": "Pau-Orthez",
+     "venue": "A",
+     "date": "06.12. 18:00",
+     "pf": 87,
+     "pa": 82
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "120:92",
+     "opponent": "Saint Quentin",
+     "venue": "H",
+     "date": "26.12. 17:30",
+     "pf": 120,
+     "pa": 92
+    },
+    {
+     "wl": "W",
+     "score": "97:68",
+     "opponent": "Dijon",
+     "venue": "H",
+     "date": "20.12. 18:00",
+     "pf": 97,
+     "pa": 68
+    },
+    {
+     "wl": "W",
+     "score": "89:108",
+     "opponent": "Lyon-Villeurbanne",
+     "venue": "A",
+     "date": "13.12. 18:00",
+     "pf": 108,
+     "pa": 89
+    },
+    {
+     "wl": "W",
+     "score": "82:87",
+     "opponent": "Pau-Orthez",
+     "venue": "A",
+     "date": "06.12. 18:00",
+     "pf": 87,
+     "pa": 82
+    }
+   ],
+   "next": {
+    "date": "10.01.2027",
+    "opponent": "Nanterre"
+   },
+   "note": ""
+  },
+  {
    "name": "Real Madrid",
    "logo": "logos/f377a388f5c4.png",
    "league": "ACB",
@@ -663,362 +912,6 @@
    "note": ""
   },
   {
-   "name": "Virtus Bologna",
-   "logo": "logos/a521f88d4d91.png",
-   "league": "Lega A",
-   "league_logo": "logos/a535f34abeaf.png",
-   "rank": 1,
-   "record": "12-1",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "109:104",
-     "opponent": "Tortona",
-     "venue": "H",
-     "date": "26.12. 19:00",
-     "pf": 109,
-     "pa": 104
-    },
-    {
-     "wl": "W",
-     "score": "78:107",
-     "opponent": "Reggiana",
-     "venue": "A",
-     "date": "20.12. 18:30",
-     "pf": 107,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "90:78",
-     "opponent": "Udine",
-     "venue": "H",
-     "date": "13.12. 17:15",
-     "pf": 90,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "80:100",
-     "opponent": "Treviso",
-     "venue": "A",
-     "date": "07.12. 19:00",
-     "pf": 100,
-     "pa": 80
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "109:104",
-     "opponent": "Tortona",
-     "venue": "H",
-     "date": "26.12. 19:00",
-     "pf": 109,
-     "pa": 104
-    },
-    {
-     "wl": "W",
-     "score": "78:107",
-     "opponent": "Reggiana",
-     "venue": "A",
-     "date": "20.12. 18:30",
-     "pf": 107,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "90:78",
-     "opponent": "Udine",
-     "venue": "H",
-     "date": "13.12. 17:15",
-     "pf": 90,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "80:100",
-     "opponent": "Treviso",
-     "venue": "A",
-     "date": "07.12. 19:00",
-     "pf": 100,
-     "pa": 80
-    }
-   ],
-   "next": {
-    "date": "03.01.2027",
-    "opponent": "Basket Napoli"
-   },
-   "note": ""
-  },
-  {
-   "name": "Partizan Mozzart Bet",
-   "logo": "logos/b85eb70fe82f.png",
-   "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
-   "rank": 2,
-   "record": "9-2",
-   "last5": [
-    {
-     "wl": "L",
-     "score": "78:75",
-     "opponent": "Cluj-Napoca",
-     "venue": "A",
-     "date": "26.12. 15:00",
-     "pf": 75,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "79:94",
-     "opponent": "Mega Basket",
-     "venue": "A",
-     "date": "20.12. 18:30",
-     "pf": 94,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "71:102",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "A",
-     "date": "05.12. 19:00",
-     "pf": 102,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "78:76",
-     "opponent": "Dubai",
-     "venue": "H",
-     "date": "22.11. 18:30",
-     "pf": 78,
-     "pa": 76
-    }
-   ],
-   "games": [
-    {
-     "wl": "L",
-     "score": "78:75",
-     "opponent": "Cluj-Napoca",
-     "venue": "A",
-     "date": "26.12. 15:00",
-     "pf": 75,
-     "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "79:94",
-     "opponent": "Mega Basket",
-     "venue": "A",
-     "date": "20.12. 18:30",
-     "pf": 94,
-     "pa": 79
-    },
-    {
-     "wl": "W",
-     "score": "71:102",
-     "opponent": "Perspektiva Ilirija",
-     "venue": "A",
-     "date": "05.12. 19:00",
-     "pf": 102,
-     "pa": 71
-    },
-    {
-     "wl": "W",
-     "score": "78:76",
-     "opponent": "Dubai",
-     "venue": "H",
-     "date": "22.11. 18:30",
-     "pf": 78,
-     "pa": 76
-    }
-   ],
-   "next": {
-    "date": "03.01.2027",
-    "opponent": "Studentski Centar"
-   },
-   "note": ""
-  },
-  {
-   "name": "Zalgiris Kaunas",
-   "logo": "logos/207f4b8cf1bd.png",
-   "league": "LKL",
-   "league_logo": "logos/c5eddc9adb50.png",
-   "rank": 1,
-   "record": "15-0",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "84:114",
-     "opponent": "Jonava",
-     "venue": "A",
-     "date": "26.12. 14:50",
-     "pf": 114,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "107:86",
-     "opponent": "Nevezis",
-     "venue": "H",
-     "date": "20.12. 14:50",
-     "pf": 107,
-     "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "64:108",
-     "opponent": "Taurage",
-     "venue": "A",
-     "date": "12.12. 15:00",
-     "pf": 108,
-     "pa": 64
-    },
-    {
-     "wl": "W",
-     "score": "98:91",
-     "opponent": "Rytas",
-     "venue": "H",
-     "date": "06.12. 14:50",
-     "pf": 98,
-     "pa": 91
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "84:114",
-     "opponent": "Jonava",
-     "venue": "A",
-     "date": "26.12. 14:50",
-     "pf": 114,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "107:86",
-     "opponent": "Nevezis",
-     "venue": "H",
-     "date": "20.12. 14:50",
-     "pf": 107,
-     "pa": 86
-    },
-    {
-     "wl": "W",
-     "score": "64:108",
-     "opponent": "Taurage",
-     "venue": "A",
-     "date": "12.12. 15:00",
-     "pf": 108,
-     "pa": 64
-    },
-    {
-     "wl": "W",
-     "score": "98:91",
-     "opponent": "Rytas",
-     "venue": "H",
-     "date": "06.12. 14:50",
-     "pf": 98,
-     "pa": 91
-    }
-   ],
-   "next": {
-    "date": "17.01.2027",
-    "opponent": "Siauliai"
-   },
-   "note": ""
-  },
-  {
-   "name": "Paris",
-   "logo": "logos/32485d516fe0.png",
-   "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
-   "rank": 1,
-   "record": "13-1",
-   "last5": [
-    {
-     "wl": "W",
-     "score": "120:92",
-     "opponent": "Saint Quentin",
-     "venue": "H",
-     "date": "26.12. 17:30",
-     "pf": 120,
-     "pa": 92
-    },
-    {
-     "wl": "W",
-     "score": "97:68",
-     "opponent": "Dijon",
-     "venue": "H",
-     "date": "20.12. 18:00",
-     "pf": 97,
-     "pa": 68
-    },
-    {
-     "wl": "W",
-     "score": "89:108",
-     "opponent": "Lyon-Villeurbanne",
-     "venue": "A",
-     "date": "13.12. 18:00",
-     "pf": 108,
-     "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "82:87",
-     "opponent": "Pau-Orthez",
-     "venue": "A",
-     "date": "06.12. 18:00",
-     "pf": 87,
-     "pa": 82
-    }
-   ],
-   "games": [
-    {
-     "wl": "W",
-     "score": "120:92",
-     "opponent": "Saint Quentin",
-     "venue": "H",
-     "date": "26.12. 17:30",
-     "pf": 120,
-     "pa": 92
-    },
-    {
-     "wl": "W",
-     "score": "97:68",
-     "opponent": "Dijon",
-     "venue": "H",
-     "date": "20.12. 18:00",
-     "pf": 97,
-     "pa": 68
-    },
-    {
-     "wl": "W",
-     "score": "89:108",
-     "opponent": "Lyon-Villeurbanne",
-     "venue": "A",
-     "date": "13.12. 18:00",
-     "pf": 108,
-     "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "82:87",
-     "opponent": "Pau-Orthez",
-     "venue": "A",
-     "date": "06.12. 18:00",
-     "pf": 87,
-     "pa": 82
-    }
-   ],
-   "next": {
-    "date": "10.01.2027",
-    "opponent": "Nanterre"
-   },
-   "note": ""
-  },
-  {
    "name": "Hapoel Tel Aviv",
    "logo": "logos/fb32ddc6ad65.png",
    "league": "Super League",
@@ -1122,6 +1015,95 @@
    "next": {
     "date": "03.01.2027",
     "opponent": "Maccabi Ironi Ramat Gan"
+   },
+   "note": ""
+  },
+  {
+   "name": "Zalgiris Kaunas",
+   "logo": "logos/207f4b8cf1bd.png",
+   "league": "LKL",
+   "league_logo": "logos/c5eddc9adb50.png",
+   "rank": 1,
+   "record": "15-0",
+   "last5": [
+    {
+     "wl": "W",
+     "score": "84:114",
+     "opponent": "Jonava",
+     "venue": "A",
+     "date": "26.12. 14:50",
+     "pf": 114,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "107:86",
+     "opponent": "Nevezis",
+     "venue": "H",
+     "date": "20.12. 14:50",
+     "pf": 107,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "64:108",
+     "opponent": "Taurage",
+     "venue": "A",
+     "date": "12.12. 15:00",
+     "pf": 108,
+     "pa": 64
+    },
+    {
+     "wl": "W",
+     "score": "98:91",
+     "opponent": "Rytas",
+     "venue": "H",
+     "date": "06.12. 14:50",
+     "pf": 98,
+     "pa": 91
+    }
+   ],
+   "games": [
+    {
+     "wl": "W",
+     "score": "84:114",
+     "opponent": "Jonava",
+     "venue": "A",
+     "date": "26.12. 14:50",
+     "pf": 114,
+     "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "107:86",
+     "opponent": "Nevezis",
+     "venue": "H",
+     "date": "20.12. 14:50",
+     "pf": 107,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "64:108",
+     "opponent": "Taurage",
+     "venue": "A",
+     "date": "12.12. 15:00",
+     "pf": 108,
+     "pa": 64
+    },
+    {
+     "wl": "W",
+     "score": "98:91",
+     "opponent": "Rytas",
+     "venue": "H",
+     "date": "06.12. 14:50",
+     "pf": 98,
+     "pa": 91
+    }
+   ],
+   "next": {
+    "date": "17.01.2027",
+    "opponent": "Siauliai"
    },
    "note": ""
   },
