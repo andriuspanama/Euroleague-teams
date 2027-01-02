@@ -1,6 +1,6 @@
 {
  "title": "EuroLeague 2026-2027",
- "updated": "2027-01-02 01:48",
+ "updated": "2027-01-02 09:50",
  "comp_logo": "logos/5023133ad812.png",
  "teams": [
   {
@@ -292,7 +292,7 @@
    "name": "Dubai",
    "logo": "logos/8f361860857d.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 1,
    "record": "11-1",
    "last5": [
@@ -470,7 +470,7 @@
    "name": "Crvena Zvezda Meridianbet",
    "logo": "logos/69a25cbc4b87.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 2,
    "record": "9-2",
    "last5": [
@@ -541,7 +541,7 @@
    "name": "Partizan Mozzart Bet",
    "logo": "logos/b85eb70fe82f.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 2,
    "record": "9-2",
    "last5": [
@@ -817,8 +817,8 @@
     }
    ],
    "next": {
-    "date": "03.01. 18:55",
-    "opponent": "Maccabi Ironi Ramat Gan"
+    "date": "09.01. 17:15",
+    "opponent": "Hapoel Holon"
    },
    "note": ""
   },
@@ -826,7 +826,7 @@
    "name": "Olimpia Milano",
    "logo": "logos/8ba53e5cb6fd.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 3,
    "record": "9-4",
    "last5": [
@@ -915,7 +915,7 @@
    "name": "Virtus Bologna",
    "logo": "logos/a521f88d4d91.png",
    "league": "Lega A",
-   "league_logo": "logos/b55c66fda764.png",
+   "league_logo": "logos/a535f34abeaf.png",
    "rank": 1,
    "record": "12-1",
    "last5": [
@@ -1654,8 +1654,8 @@
     }
    ],
    "next": {
-    "date": "02.01. 16:30",
-    "opponent": "Hapoel Beer Sheva"
+    "date": "04.01. 16:30",
+    "opponent": "Ironi Eilat"
    },
    "note": ""
   },
